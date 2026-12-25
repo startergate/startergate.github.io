@@ -5,4 +5,4 @@
 :HL["/_next/static/chunks/0rktmd-ullahy.css","style"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["og","og.png"]},"h":48,"c":"$Q2"}]]
-0:{"b":"jcTtHEmDDpjNoYoGG4XzI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2FDRWfWn9idw0vy7fGq9W","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
